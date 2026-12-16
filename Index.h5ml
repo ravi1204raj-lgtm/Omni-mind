@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d18">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>OMNI-MIND AI Terminal</title>
 <style>
 body {
@@ -47,5 +48,13 @@ Open OMNI-MIND Terminal →
 </a>
 <p>Demo/sample data may be displayed. This website does not enable live trading or guarantee investment returns.</p>
 </main>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
 </body>
 </html>
+
